@@ -1,36 +1,39 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Hanzala Faheem | Portfolio
 
-## Getting Started
+Personal portfolio built with HTML5, CSS3 and vanilla JavaScript. No frameworks, no build step, no backend, so it runs on GitHub Pages as is.
 
-First, run the development server:
-
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## Structure
+```
+index.html   page content and SEO meta tags
+style.css    design tokens, layout, responsive rules
+script.js    mobile menu, scroll effects, contact form
+assets/      put profile.jpg here
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Before you publish
+1. **Add your photo.** Save your CV photograph as `assets/profile.jpg` (square, about 800x800 px, under 200 KB). Until then an initials badge is shown.
+2. **Add project links.** In `index.html`, replace each `<span class="plink">` with
+   `<a class="plink" href="https://github.com/USERNAME/REPO" target="_blank" rel="noopener">GitHub</a>`.
+3. **Add GitHub and LinkedIn.** In the Contact section, replace the two `placeholder` items with real links.
+4. Optionally set the final site URL in `<head>` by adding `<link rel="canonical" href="https://USERNAME.github.io/REPO/">`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Deploy to GitHub Pages
+1. Create a repository on GitHub (for example `portfolio`, or `USERNAME.github.io` for a root URL). Set it to **Public**.
+2. Upload the contents of this folder so `index.html` sits at the repository root. Use **Add file > Upload files** and drag everything in, then **Commit changes**. Or with Git:
+   ```bash
+   git init
+   git add .
+   git commit -m "Add portfolio"
+   git branch -M main
+   git remote add origin https://github.com/USERNAME/REPO.git
+   git push -u origin main
+   ```
+3. Open **Settings > Pages**. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/ (root)`, then **Save**.
+4. Wait one to two minutes. Your site will be live at `https://USERNAME.github.io/REPO/` (or `https://USERNAME.github.io/` for a `USERNAME.github.io` repository).
+5. To update the site later, commit changes to `main`; Pages redeploys automatically.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Contact form
+GitHub Pages has no server, so the form does not send messages itself. It validates the fields and opens the visitor's email app with a prepared message to your address. To receive messages directly, connect a form service such as Formspree or Web3Forms and point the form's `action` to its endpoint.
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Testing locally
+Open `index.html` in a browser, or run `python -m http.server` in this folder and visit `http://localhost:8000`.
