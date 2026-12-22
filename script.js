@@ -13,10 +13,10 @@
   menu.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => setMenu(false)));
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setMenu(false); });
 
-  /* ---- Profile photo fallback: show initials if assets/profile.jpg is missing ---- */
+  /* ---- Profile photo fallback: show initials if the profile image is unavailable ---- */
   const photo = document.getElementById('photo');
   const frame = photo.closest('.photo');
-  const checkPhoto = () => { if (!photo.complete || photo.naturalWidth === 0) frame.classList.add('no-img'); };
+  const checkPhoto = () => { if (photo.complete && photo.naturalWidth === 0) frame.classList.add('no-img'); };
   photo.addEventListener('error', () => frame.classList.add('no-img'));
   if (photo.complete) checkPhoto();
 

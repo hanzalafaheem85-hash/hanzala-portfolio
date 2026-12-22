@@ -47,23 +47,38 @@
           <div class="actions">
             <a class="btn primary" href="#projects">View my projects</a>
             <a class="btn ghost" href="#contact">Contact me</a>
+            <a class="btn ghost cv-download" href="assets/Hanzala_Faheem_CV.pdf" download="Hanzala_Faheem_CV.pdf">
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 17v3h14v-3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Download My CV
+            </a>
           </div>
         </div>
 
         <div class="hero-visual">
           <div class="photo">
-            <!-- Replace assets/profile.jpg with your CV photograph -->
-            <img src="assets/profile.jpg" alt="Portrait of Hanzala Faheem" width="400" height="400" fetchpriority="high" id="photo">
+            <img src="assets/profile.png" alt="Portrait of Hanzala Faheem" width="400" height="400" fetchpriority="high" id="photo">
             <span class="initials" aria-hidden="true">HF</span>
           </div>
-          <div class="code glass" aria-hidden="true">
-            <div class="code-bar"><i></i><i></i><i></i><b>profile.js</b></div>
-<pre><span class="k">const</span> <span class="v">hanzala</span> = {
-  <span class="p">degree</span>: <span class="s">"BS Software Engineering"</span>,
-  <span class="p">university</span>: <span class="s">"IUB"</span>,
-  <span class="p">cgpa</span>: <span class="s">"3.44 / 4.00"</span>,
-  <span class="p">based</span>: <span class="s">"Bahawalpur, Pakistan"</span>
-};</pre>
+          <div class="profile-card glass" aria-label="Developer profile">
+            <div class="profile-card-head">
+              <span class="profile-icon" aria-hidden="true">HF</span>
+              <div>
+                <p class="profile-eyebrow">Developer profile</p>
+                <h2>Hanzala Faheem</h2>
+              </div>
+              <span class="profile-indicator" aria-hidden="true"></span>
+            </div>
+            <dl class="profile-details">
+              <div><dt>Role</dt><dd>Software Engineering Undergraduate</dd></div>
+              <div><dt>University</dt><dd>IUB</dd></div>
+              <div><dt>CGPA</dt><dd>3.44 / 4.00</dd></div>
+            </dl>
+            <div class="profile-skills">
+              <span class="profile-skills-label">Core skills</span>
+              <ul class="chips small" aria-label="Skills">
+                <li>Python</li><li>C++</li><li>SQL</li><li>HTML</li><li>CSS</li>
+              </ul>
+            </div>
           </div>
         </div>
       </div>
@@ -111,9 +126,12 @@
             <h3>Learning Management System</h3>
             <p>A learning management system that stores and manages its data in a relational database, with the application logic written in Python.</p>
             <ul class="chips small"><li>Python</li><li>Oracle Database 10g</li><li>SQL</li></ul>
-            <div class="links">
-              <!-- Replace each <span> with: <a class="plink" href="YOUR_URL" target="_blank" rel="noopener">GitHub</a> -->
-              <span class="plink" title="Add your repository link">GitHub link</span>
+            <div class="project-links">
+              <a class="project-github" href="https://github.com/REPLACE_WITH_USERNAME/REPLACE_WITH_LMS_REPOSITORY" target="_blank" rel="noopener noreferrer" aria-label="View Learning Management System on GitHub; replace the placeholder repository URL">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.08c-3.1.67-3.76-1.32-3.76-1.32-.5-1.28-1.23-1.62-1.23-1.62-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15 1 .1.76 2.67 3.34 1.9.1-.72.39-1.21.7-1.49-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.21 1.15-2.99-.12-.28-.5-1.42.11-2.95 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.11-1.44 3.05-1.14 3.05-1.14.61 1.53.23 2.67.11 2.95.72.78 1.15 1.77 1.15 2.99 0 4.29-2.61 5.23-5.1 5.51.4.35.75 1.03.75 2.08v3.08c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/></svg>
+                <span>View on GitHub</span>
+              </a>
+              <span class="repository-note">Repository URL placeholder — replace the link in index.html.</span>
               <span class="plink" title="Add your demo link">Demo link</span>
             </div>
           </article>
@@ -121,8 +139,12 @@
             <h3>E-commerce website</h3>
             <p>A responsive online store front end that presents products and a shopping experience using core web technologies.</p>
             <ul class="chips small"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-            <div class="links">
-              <span class="plink" title="Add your repository link">GitHub link</span>
+            <div class="project-links">
+              <a class="project-github" href="https://github.com/REPLACE_WITH_USERNAME/REPLACE_WITH_ECOMMERCE_REPOSITORY" target="_blank" rel="noopener noreferrer" aria-label="View E-commerce website on GitHub; replace the placeholder repository URL">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.08c-3.1.67-3.76-1.32-3.76-1.32-.5-1.28-1.23-1.62-1.23-1.62-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15 1 .1.76 2.67 3.34 1.9.1-.72.39-1.21.7-1.49-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.21 1.15-2.99-.12-.28-.5-1.42.11-2.95 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.11-1.44 3.05-1.14 3.05-1.14.61 1.53.23 2.67.11 2.95.72.78 1.15 1.77 1.15 2.99 0 4.29-2.61 5.23-5.1 5.51.4.35.75 1.03.75 2.08v3.08c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/></svg>
+                <span>View on GitHub</span>
+              </a>
+              <span class="repository-note">Repository URL placeholder — replace the link in index.html.</span>
               <span class="plink" title="Add your demo link">Demo link</span>
             </div>
           </article>
@@ -130,8 +152,12 @@
             <h3>Car parking game</h3>
             <p>A 3D driving and parking game developed in Unity, with gameplay and controls scripted in C#.</p>
             <ul class="chips small"><li>Unity</li><li>C#</li></ul>
-            <div class="links">
-              <span class="plink" title="Add your repository link">GitHub link</span>
+            <div class="project-links">
+              <a class="project-github" href="https://github.com/REPLACE_WITH_USERNAME/REPLACE_WITH_CAR_PARKING_GAME_REPOSITORY" target="_blank" rel="noopener noreferrer" aria-label="View Car parking game on GitHub; replace the placeholder repository URL">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.08c-3.1.67-3.76-1.32-3.76-1.32-.5-1.28-1.23-1.62-1.23-1.62-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15 1 .1.76 2.67 3.34 1.9.1-.72.39-1.21.7-1.49-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.21 1.15-2.99-.12-.28-.5-1.42.11-2.95 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.11-1.44 3.05-1.14 3.05-1.14.61 1.53.23 2.67.11 2.95.72.78 1.15 1.77 1.15 2.99 0 4.29-2.61 5.23-5.1 5.51.4.35.75 1.03.75 2.08v3.08c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/></svg>
+                <span>View on GitHub</span>
+              </a>
+              <span class="repository-note">Repository URL placeholder — replace the link in index.html.</span>
               <span class="plink" title="Add your demo link">Demo link</span>
             </div>
           </article>
@@ -181,14 +207,28 @@
         <div>
           <h2>Contact</h2>
           <p class="prose">I am happy to hear about opportunities, collaborations or questions about my work.</p>
+          <a class="btn primary cv-download contact-download" href="assets/Hanzala_Faheem_CV.pdf" download="Hanzala_Faheem_CV.pdf">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 17v3h14v-3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Download My CV
+          </a>
           <ul class="contact-list">
             <li><span>Email</span><a href="mailto:hanzalafaheem85@gmail.com">hanzalafaheem85@gmail.com</a></li>
             <li><span>Phone</span><a href="tel:+923296536801">+92 329 6536801</a></li>
             <li><span>Location</span>Bahawalpur, Pakistan</li>
-            <!-- Replace the spans below with real links, e.g. <a href="https://github.com/USERNAME"> -->
-            <li><span>GitHub</span><em class="placeholder">Add your GitHub profile link</em></li>
-            <li><span>LinkedIn</span><em class="placeholder">Add your LinkedIn profile link</em></li>
           </ul>
+          <div class="social-block">
+            <h3>Connect With Me</h3>
+            <div class="social-links">
+              <a class="social-link" href="https://github.com/hanzalafaheem85-hash" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile (opens in a new tab)">
+                <svg class="social-icon github-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.08c-3.1.67-3.76-1.32-3.76-1.32-.5-1.28-1.23-1.62-1.23-1.62-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15 1 .1.76 2.67 3.34 1.9.1-.72.39-1.21.7-1.49-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.21 1.15-2.99-.12-.28-.5-1.42.11-2.95 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.11-1.44 3.05-1.14 3.05-1.14.61 1.53.23 2.67.11 2.95.72.78 1.15 1.77 1.15 2.99 0 4.29-2.61 5.23-5.1 5.51.4.35.75 1.03.75 2.08v3.08c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/></svg>
+                <span>GitHub</span>
+              </a>
+              <a class="social-link" href="https://www.linkedin.com/in/hanzalagraphics/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile (opens in a new tab)">
+                <svg class="social-icon linkedin-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 2H3.55C2.69 2 2 2.68 2 3.52v16.96c0 .84.69 1.52 1.55 1.52h16.9c.85 0 1.55-.68 1.55-1.52V3.52c0-.84-.7-1.52-1.55-1.52ZM7.93 18.7H4.96V9.12h2.97v9.58ZM6.45 7.81a1.72 1.72 0 1 1 0-3.44 1.72 1.72 0 0 1 0 3.44Zm12.26 10.89h-2.97v-4.66c0-1.11-.02-2.54-1.55-2.54-1.55 0-1.79 1.21-1.79 2.46v4.74H9.43V9.12h2.85v1.31h.04c.4-.75 1.37-1.55 2.82-1.55 3.02 0 3.57 1.99 3.57 4.58v5.24Z"/></svg>
+                <span>LinkedIn</span>
+              </a>
+            </div>
+          </div>
         </div>
 
         <form class="card glass form" id="contact-form" novalidate>
@@ -204,7 +244,19 @@
   </main>
 
   <footer class="footer">
-    <div class="wrap"><p>&copy; <span id="year">2026</span> Hanzala Faheem. Built with HTML, CSS and JavaScript.</p></div>
+    <div class="wrap footer-content">
+      <p>&copy; <span id="year">2026</span> Hanzala Faheem. Built with HTML, CSS and JavaScript.</p>
+      <nav class="footer-social" aria-label="Social profiles">
+        <a href="https://github.com/hanzalafaheem85-hash" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile (opens in a new tab)">
+          <svg class="social-icon github-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.08c-3.1.67-3.76-1.32-3.76-1.32-.5-1.28-1.23-1.62-1.23-1.62-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15 1 .1.76 2.67 3.34 1.9.1-.72.39-1.21.7-1.49-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.21 1.15-2.99-.12-.28-.5-1.42.11-2.95 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.11-1.44 3.05-1.14 3.05-1.14.61 1.53.23 2.67.11 2.95.72.78 1.15 1.77 1.15 2.99 0 4.29-2.61 5.23-5.1 5.51.4.35.75 1.03.75 2.08v3.08c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/></svg>
+          <span>GitHub</span>
+        </a>
+        <a href="https://www.linkedin.com/in/hanzalagraphics/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile (opens in a new tab)">
+          <svg class="social-icon linkedin-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 2H3.55C2.69 2 2 2.68 2 3.52v16.96c0 .84.69 1.52 1.55 1.52h16.9c.85 0 1.55-.68 1.55-1.52V3.52c0-.84-.7-1.52-1.55-1.52ZM7.93 18.7H4.96V9.12h2.97v9.58ZM6.45 7.81a1.72 1.72 0 1 1 0-3.44 1.72 1.72 0 0 1 0 3.44Zm12.26 10.89h-2.97v-4.66c0-1.11-.02-2.54-1.55-2.54-1.55 0-1.79 1.21-1.79 2.46v4.74H9.43V9.12h2.85v1.31h.04c.4-.75 1.37-1.55 2.82-1.55 3.02 0 3.57 1.99 3.57 4.58v5.24Z"/></svg>
+          <span>LinkedIn</span>
+        </a>
+      </nav>
+    </div>
   </footer>
 
   <script src="script.js" defer></script>

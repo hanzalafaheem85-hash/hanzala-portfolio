@@ -7,11 +7,11 @@ Personal portfolio built with HTML5, CSS3 and vanilla JavaScript. No frameworks,
 index.html   page content and SEO meta tags
 style.css    design tokens, layout, responsive rules
 script.js    mobile menu, scroll effects, contact form
-assets/      put profile.jpg here
+assets/      profile.png, source CV image, and downloadable PDF
 ```
 
 ## Before you publish
-1. **Add your photo.** Save your CV photograph as `assets/profile.jpg` (square, about 800x800 px, under 200 KB). Until then an initials badge is shown.
+1. **Profile and CV.** The hero uses `assets/profile.png`. The downloadable `assets/Hanzala_Faheem_CV.pdf` is created from the supplied `assets/cv.jpg`; replace the PDF if you update the source CV.
 2. **Add project links.** In `index.html`, replace each `<span class="plink">` with
    `<a class="plink" href="https://github.com/USERNAME/REPO" target="_blank" rel="noopener">GitHub</a>`.
 3. **Add GitHub and LinkedIn.** In the Contact section, replace the two `placeholder` items with real links.
